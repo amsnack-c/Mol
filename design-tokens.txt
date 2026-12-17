@@ -1,0 +1,20 @@
+Spectrum 01 #025C7F
+Spectrum 02 #027B96
+Spectrum 03 #069AA4 [primary]
+Spectrum 04 #51B7AA
+Spectrum 05 #87D1AC
+Spectrum 06 #C0E9AF [primary]
+Spectrum 07 #FEF8BE [primary]
+Spectrum 08 #FFE1A5
+Spectrum 09 #FFC991
+Spectrum 10 #FFB085 [primary]
+Spectrum 11 #FB9481
+Spectrum 12 #F37986
+Spectrum 13 #E65E8E [primary]
+
+Three dominant colors: Spectrum 13, Spectrum 07, Spectrum 06.
+Other primary accents: Spectrum 03 and Spectrum 10.
+Distribution rule: use all five primary colors across the interface; use the three dominant colors together in any three-part visual group.
+Background: #FFF8EF
+Persian font: IBM Plex Sans Arabic
+English font: Manrope
